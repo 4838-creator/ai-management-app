@@ -1,0 +1,91 @@
+.filter-bar {
+    display: flex;
+    align-items: flex-end;
+    /* Align inputs to bottom */
+    gap: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.filter-group label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    margin-left: var(--spacing-xs);
+}
+
+/* Toggle Buttons */
+.toggle-group {
+    display: flex;
+    background: rgba(0, 0, 0, 0.05);
+    /* Slight dark background */
+    border-radius: var(--radius-lg);
+    padding: 4px;
+    gap: 4px;
+}
+
+.toggle-btn {
+    border: none;
+    background: transparent;
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.toggle-btn.active {
+    background: var(--color-surface);
+    color: var(--color-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.toggle-btn:hover:not(.active) {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* Selects & Inputs */
+select,
+input {
+    padding: 10px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    min-width: 140px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+select:focus,
+input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Search */
+.search-group {
+    margin-left: auto;
+    /* Push to right */
+    position: relative;
+}
+
+.search-group input {
+    padding-left: 40px;
+    width: 240px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 12px;
+    bottom: 10px;
+    color: var(--color-text-secondary);
+    font-size: 1rem;
+}
